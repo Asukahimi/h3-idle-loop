@@ -179,4 +179,4 @@ scripts/add_full_pipeline.py        构建工作流 JSON 的脚本
 
 ## 许可
 
-脚本 MIT。模型和生成内容按各自许可。
+代码与脚本以 MIT 发布，见 [LICENSE](LICENSE)。模型和生成内容按各自的许可。

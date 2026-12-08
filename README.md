@@ -179,4 +179,4 @@ For a truly invisible seam, cross-fade 2–3 frames at the head and tail in post
 
 ## License
 
-Scripts MIT. Models and generated content fall under their respective licenses.
+Code and scripts are released under the MIT License, see [LICENSE](LICENSE). Models and generated content fall under their respective licenses.
